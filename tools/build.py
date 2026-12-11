@@ -162,9 +162,11 @@ def page(meta, body):
   <meta name="viewport" content="width=device-width, initial-scale=1">{base}
   <title>{meta['title']}</title>
   <meta name="description" content="{meta['description']}">{robots}{canonical}
-  <meta name="theme-color" content="#121110">{og}
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#ffffff">{og}
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="assets/favicon.svg?v={asset_version('assets/favicon.svg')}" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v={asset_version('assets/apple-touch-icon.png')}">
+  <link rel="manifest" href="site.webmanifest">
   <link rel="preload" href="assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css?v={asset_version('assets/css/style.css')}">{ld}
 </head>
